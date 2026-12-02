@@ -1,0 +1,24 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.mlappinstall
+*.prj
+
+# MATLAB cache / project state
+codegen/
+slprj/
+*.autosave
+
+# Generated CFD output
+results/*
+!results/.gitkeep
+*.mat
+*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
